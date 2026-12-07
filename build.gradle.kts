@@ -75,7 +75,7 @@ dependencies {
     implementation("com.papertrailapp:logback-syslog4j:1.0.0")
     implementation("org.codehaus.janino:janino:3.1.12")
     testImplementation(kotlin("test"))
-    testImplementation("no.nav.security:mock-oauth2-server:7.0.1")
+    testImplementation("no.nav.security:mock-oauth2-server:7.0.2")
     testImplementation("org.testcontainers:testcontainers:$testContainersVersion")
     testImplementation("org.testcontainers:gcloud:$testContainersVersion")
     testImplementation("org.testcontainers:kafka:$testContainersVersion")
