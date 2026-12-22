@@ -46,7 +46,7 @@ tasks.named("shadowJar", com.github.jengelman.gradle.plugins.shadow.tasks.Shadow
 
 val javalinVersion = "7.3.0"
 val micrometerVersion = "1.18.0"
-val jacksonVersion = "2.23.0"
+val jacksonVersion = "2.23.1"
 val tokenSupportVersion = "6.0.13"
 val testContainersVersion = "1.21.4"
 
@@ -59,7 +59,7 @@ dependencies {
     implementation("io.micrometer:micrometer-registry-prometheus:$micrometerVersion")
     implementation("io.prometheus:simpleclient_common:0.16.0")
 
-    api(platform("com.google.cloud:libraries-bom:26.95.0"))
+    api(platform("com.google.cloud:libraries-bom:26.96.0"))
     implementation("com.google.cloud:google-cloud-bigquery")
     implementation("com.google.cloud:google-cloud-bigquerystorage")
 
@@ -75,7 +75,7 @@ dependencies {
     implementation("com.papertrailapp:logback-syslog4j:1.0.0")
     implementation("org.codehaus.janino:janino:3.1.12")
     testImplementation(kotlin("test"))
-    testImplementation("no.nav.security:mock-oauth2-server:7.0.2")
+    testImplementation("no.nav.security:mock-oauth2-server:8.0.1")
     testImplementation("org.testcontainers:testcontainers:$testContainersVersion")
     testImplementation("org.testcontainers:gcloud:$testContainersVersion")
     testImplementation("org.testcontainers:kafka:$testContainersVersion")
